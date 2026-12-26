@@ -1,0 +1,33 @@
+[build-system]
+
+requires = ["setuptools>=77"]
+
+build-backend = "setuptools.build_meta"
+
+[project]
+
+name = "paysig-server"
+
+version = "0.2.0b2"
+
+description = "Server-side PaySig checkout and webhook SDK"
+
+requires-python = ">=3.10"
+
+license = "MIT"
+license-files = ["LICENSE.txt"]
+
+readme = "README.md"
+authors = [{name = "PaySig Technologies Ltd", email = "support@paysig.io"}]
+classifiers = ["Development Status :: 4 - Beta", "Programming Language :: Python :: 3", "Operating System :: OS Independent"]
+
+[tool.setuptools]
+
+packages = ["paysig"]
+
+
+[project.urls]
+Documentation = "https://docs.paysig.io/sdks"
+Homepage = "https://paysig.io"
+Source = "https://github.com/paysig/paysig-python"
+Issues = "https://github.com/paysig/paysig-python/issues"
